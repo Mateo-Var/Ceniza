@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CENIZA — Buscar</title>
+<meta name="description" content="Streetwear oversize, gótico y ochentero. Hecho en Bogotá.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Metal+Mania&family=Unbounded:wght@800&family=Oranienbaum&family=UnifrakturMaguntia&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/escala.js"></script>
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=2">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#0A0A0A">
+</head>
+<body data-page="buscar">
+<a class="sr-only" href="#main">Saltar al contenido</a>
+<div class="announce"><span>Envío gratis desde [MONTO]</span><span aria-hidden="true">✝</span><span>Pago contraentrega</span><span aria-hidden="true">✝</span><span>Envíos a toda Colombia</span></div>
+<div class="site-header-wrap">
+<header class="site-header container">
+<a class="logo" href="index.html" aria-label="Ceniza, inicio"><img src="img/logo-ceniza.png" alt="" width="61" height="50"><span>ceniza</span></a>
+<nav class="nav" aria-label="Principal"><a href="tienda.html">Tienda</a><a href="index.html#nuevo">Nuevo</a><a href="colecciones.html">Colecciones</a><a href="flash-sale.html" class="nav-sale">Flash sale</a><a href="galeria.html">Galería</a></nav>
+<div class="icons">
+<a class="icon-link" href="buscar.html" aria-label="Buscar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></a>
+<a class="icon-link" href="cuenta.html" aria-label="Mi cuenta"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></a>
+<a class="icon-link" href="bolsa.html" aria-label="Bolsa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8z M9 8V6a3 3 0 0 1 6 0v2"></path></svg><span class="bag-count"></span></a>
+</div>
+</header>
+</div>
+<main id="main">
+<section class="search container">
+<label for="q" class="sec-title">Buscar /</label>
+<div class="search__field"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input id="q" type="search" placeholder="Hoodie, cuero, encaje…" autocomplete="off"><button type="button" class="icon-sq" id="clear" aria-label="Borrar búsqueda" hidden>✕</button></div>
+<div class="tabs" id="sugg"><span class="eyebrow" style="margin-right:8px">Más buscado</span><button type="button" class="chip">Hoodie</button><button type="button" class="chip">Cuero</button><button type="button" class="chip">Encaje</button><button type="button" class="chip">Hombreras</button><button type="button" class="chip">Marfil</button></div>
+</section>
+<section class="container" style="padding-bottom:112px;display:flex;flex-direction:column;gap:28px">
+<p class="vhs" id="res-label"></p>
+<div class="cards" id="res"></div>
+<div id="none" hidden style="padding:48px 0;display:flex;flex-direction:column;gap:16px;align-items:flex-start"><p class="lead">No encontramos nada para esa búsqueda.</p><a class="link-line" href="tienda.html">Ver toda la tienda</a></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="site-footer__inner container">
+<a class="logo" href="index.html" aria-label="Ceniza, inicio"><img src="img/logo-ceniza.png" alt="" width="49" height="40"><span>ceniza</span></a>
+<nav class="site-footer__links" aria-label="Pie de página">
+<a href="https://instagram.com/">Instagram</a><a href="https://tiktok.com/">TikTok</a><a href="envios.html">Envíos</a><a href="guia-tallas.html">Guía de tallas</a>
+</nav>
+<span class="vhs" style="font-size:20px;letter-spacing:0.1em">■ STOP — BOGOTÁ</span>
+</div>
+</footer>
+<a class="wa-float" href="https://wa.me/" data-wa="Hola CENIZA" aria-label="Escríbenos por WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EDEAE4" stroke-width="1.5" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"></path><path d="M9 9.5c.5 2 2 3.5 4 4.5l1.2-1.2 2 1-.4 1.6c-3.5 0-7-3.5-7.5-7l1.6-.4 1 2z"></path></svg></a>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

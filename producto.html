@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CENIZA — Producto</title>
+<meta name="description" content="Streetwear oversize, gótico y ochentero. Hecho en Bogotá.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Metal+Mania&family=Unbounded:wght@800&family=Oranienbaum&family=UnifrakturMaguntia&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/escala.js"></script>
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon.png?v=2">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=2">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#0A0A0A">
+</head>
+<body data-page="producto">
+<a class="sr-only" href="#main">Saltar al contenido</a>
+<div class="announce"><span>Envío gratis desde [MONTO]</span><span aria-hidden="true">✝</span><span>Pago contraentrega</span><span aria-hidden="true">✝</span><span>Envíos a toda Colombia</span></div>
+<div class="site-header-wrap">
+<header class="site-header container">
+<a class="logo" href="index.html" aria-label="Ceniza, inicio"><img src="img/logo-ceniza.png" alt="" width="61" height="50"><span>ceniza</span></a>
+<nav class="nav" aria-label="Principal"><a href="tienda.html">Tienda</a><a href="index.html#nuevo">Nuevo</a><a href="colecciones.html">Colecciones</a><a href="flash-sale.html" class="nav-sale">Flash sale</a><a href="galeria.html">Galería</a></nav>
+<div class="icons">
+<a class="icon-link" href="buscar.html" aria-label="Buscar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg></a>
+<a class="icon-link" href="cuenta.html" aria-label="Mi cuenta"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></a>
+<a class="icon-link" href="bolsa.html" aria-label="Bolsa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8z M9 8V6a3 3 0 0 1 6 0v2"></path></svg><span class="bag-count"></span></a>
+</div>
+</header>
+</div>
+<main id="main">
+<nav class="crumbs container" aria-label="Ruta"><a href="index.html">Inicio</a><span>/</span><a href="tienda.html">Tienda</a><span>/</span><a id="crumb-cat" href="tienda.html"></a><span>/</span><span id="crumb-name" aria-current="page"></span></nav>
+<section class="pdp container">
+<div class="gallery"><div class="thumbs" id="p-thumbs"></div><div class="gallery__main" id="p-main"></div></div>
+<div class="info">
+<div class="info__head"><p class="vhs" id="p-code"></p><h1 id="p-name"></h1><p class="info__price" id="p-price"></p><p class="muted" style="margin:0;font-size:13px">Impuestos incluidos. Envío calculado al pagar.</p></div>
+<div class="opt"><p class="opt__label">Color — <span id="p-color"></span></p><div class="opt__row" id="p-swatches"></div></div>
+<div class="opt sizes">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><p class="opt__label">Talla — <span id="p-size">elige una</span></p><a class="link-line" href="guia-tallas.html">Guía de tallas</a></div>
+<div class="opt__row" id="p-sizes"></div>
+<p class="muted" style="margin:0;font-size:12px">Corte oversize. Si prefieres un ajuste más normal, elige una talla menos.</p>
+</div>
+<div class="buy">
+<div class="qty"><button type="button" id="q-dec" aria-label="Quitar una unidad">−</button><span id="q-val" aria-live="polite">1</span><button type="button" id="q-inc" aria-label="Agregar una unidad">+</button></div>
+<button type="button" class="btn" id="p-add">Agregar a la bolsa</button>
+<a class="btn btn--accent" id="p-wa" href="https://wa.me/" target="_blank" rel="noopener">Comprar por WhatsApp</a>
+</div>
+<div class="perks"><span>✝ Envíos a toda Colombia</span><span>✝ Pago contraentrega disponible</span><span>✝ Envío gratis desde [MONTO]</span></div>
+<div class="acc" id="p-acc"><div class="acc__item"><button type="button" class="acc__btn" aria-expanded="true" aria-controls="acc-0">Descripción</button><p class="acc__panel" id="acc-0"><span id="p-desc"></span></p></div><div class="acc__item"><button type="button" class="acc__btn" aria-expanded="false" aria-controls="acc-1">Medidas y ajuste</button><p class="acc__panel" id="acc-1" hidden>Corte oversize, largo a la cadera.
+El modelo mide [ALTURA] y usa talla L.
+Medidas por talla en la <a class="link-line" href="guia-tallas.html">guía de tallas</a>.</p></div><div class="acc__item"><button type="button" class="acc__btn" aria-expanded="false" aria-controls="acc-2">Composición y cuidado</button><p class="acc__panel" id="acc-2" hidden>[COMPOSICIÓN] · [GRAMAJE]
+Lavar al revés en agua fría. No usar secadora. Planchar a baja temperatura sin tocar el estampado.</p></div><div class="acc__item"><button type="button" class="acc__btn" aria-expanded="false" aria-controls="acc-3">Envíos</button><p class="acc__panel" id="acc-3" hidden>Envíos a toda Colombia en [TIEMPO DE ENTREGA].
+Pago contraentrega disponible.</p></div></div>
+</div>
+</section>
+<section class="container" style="padding-bottom:112px">
+<h2 class="sec-title" style="margin-bottom:40px">02 / <span>Completa el look</span></h2>
+<div class="cards" id="look"></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="site-footer__inner container">
+<a class="logo" href="index.html" aria-label="Ceniza, inicio"><img src="img/logo-ceniza.png" alt="" width="49" height="40"><span>ceniza</span></a>
+<nav class="site-footer__links" aria-label="Pie de página">
+<a href="https://instagram.com/">Instagram</a><a href="https://tiktok.com/">TikTok</a><a href="envios.html">Envíos</a><a href="guia-tallas.html">Guía de tallas</a>
+</nav>
+<span class="vhs" style="font-size:20px;letter-spacing:0.1em">■ STOP — BOGOTÁ</span>
+</div>
+</footer>
+<a class="wa-float" href="https://wa.me/" data-wa="Hola CENIZA" aria-label="Escríbenos por WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EDEAE4" stroke-width="1.5" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"></path><path d="M9 9.5c.5 2 2 3.5 4 4.5l1.2-1.2 2 1-.4 1.6c-3.5 0-7-3.5-7.5-7l1.6-.4 1 2z"></path></svg></a>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

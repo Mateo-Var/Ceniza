@@ -1,0 +1,2 @@
+Pon aqui las fotos de las prendas (JPG o WebP, idealmente 1200x1600 px, formato vertical 3:4).
+Luego en js/data.js cambia img: null por img: 'img/nombre-de-la-foto.jpg' en cada producto.
